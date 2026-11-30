@@ -25,10 +25,8 @@ int main() {
         }
     }
 
-
     vector<vector<bool>> visited(n, vector<bool>(m, false));
     vector<vector<char>> parent_dir(n, vector<char>(m, 0));
-
 
     int dr[] = {-1, 1, 0, 0};
     int dc[] = {0, 0, -1, 1};
