@@ -25,11 +25,11 @@ int main() {
         }
     }
 
-    // Track visited cells and the direction taken to reach each cell
+
     vector<vector<bool>> visited(n, vector<bool>(m, false));
     vector<vector<char>> parent_dir(n, vector<char>(m, 0));
 
-    // Directions: Up, Down, Left, Right
+
     int dr[] = {-1, 1, 0, 0};
     int dc[] = {0, 0, -1, 1};
     char dir_char[] = {'U', 'D', 'L', 'R'};
@@ -69,7 +69,6 @@ int main() {
         string path = "";
         int r = end.first, c = end.second;
 
-        // Backtrack from B to A
         while (r != start.first || c != start.second) {
             char d = parent_dir[r][c];
             path.push_back(d);
