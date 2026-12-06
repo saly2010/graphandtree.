@@ -25,7 +25,7 @@ int main() {
         cin >> cows[i].x >> cows[i].y >> cows[i].p;
     }
 
-    // Build directed adjacency list
+    
     vector<vector<int>> adj(n);
     for (int i = 0; i < n; i++) {
         for (int j = 0; j < n; j++) {
@@ -40,7 +40,7 @@ int main() {
 
     int max_reached = 0;
 
-    // Run BFS from each cow to count reachable cows
+    
     for (int start = 0; start < n; start++) {
         vector<bool> visited(n, false);
         queue<int> q;
